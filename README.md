@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Financeiro Alexandre</title>
+    <title>Financeiro Talisson</title>
     
     <!-- Configuração do Aplicativo (Forçando Novo Ícone Neon) -->
     <meta name="apple-mobile-web-app-capable" content="yes">
